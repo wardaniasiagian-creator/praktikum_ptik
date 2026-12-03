@@ -1,0 +1,1 @@
+pertetemuan 1 : belajar dasar gift,mulai dari gift init,add,dan commits
